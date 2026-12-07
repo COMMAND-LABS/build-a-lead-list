@@ -1,0 +1,4 @@
+- Tech/IT leaders
+- Based in the USA
+- Leadership roles: founder, C-suite, CTO
+- Company size: 10-200 employees

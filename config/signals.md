@@ -1,0 +1,3 @@
+- Their company has an open job mentioning AI or automation needs
+- They've posted about implementing AI or struggling with it
+- Their company has posted about new AI initiatives
