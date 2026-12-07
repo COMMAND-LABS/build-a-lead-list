@@ -9,7 +9,7 @@ Resources for the hands-on "Build a Lead List" lab
     - https://chatgpt.com/codex
     - https://opencode.ai/desktop
 - An Apify account (https://apify.com)
-    - Apply any promo code on the `Console > Billing > Subscription` page
+    - Apply any promo codes on the `Console > Billing > Subscription` page
 - A clearly defined offer and ICP
     - Set these values in the config folder
 
