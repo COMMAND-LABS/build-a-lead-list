@@ -1,6 +1,6 @@
 # TLDR
 
-Resources for the hands-on "Build a Lead List" with Apify lab
+Resources for the hands-on "Build a Lead List with Apify" lab
 
 ## PREREQS
 
