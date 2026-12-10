@@ -1,22 +1,26 @@
 # TLDR
 
-Resources for the hands-on "Build a Lead List" lab
+Resources for the hands-on "Build a Lead List" with Apify lab
 
-## Prereqs
+## PREREQS
 
-- Your AI agent of choice ie: Claude Code/Codex/OpenCode/etc.
+- Your AI agent workbench of choice ie: Claude Code/Codex/OpenCode/etc.
     - https://claude.ai
     - https://chatgpt.com/codex
     - https://opencode.ai/desktop
 - An Apify account
     - https://apify.com
     - Apply any promo codes on the `Console > Billing > Subscription` page
-- A clearly defined offer and ICP
-    - Set these values in the config folder
+- A clearly defined OFFER and ICP
 
-## Overview of pipeline
+## OVERVIEW OF PIPELINE
 
-1. Get initial lead list
-2. Enrich leads
-3. Identify Buying Signals
-4. Build final lead list
+Ask your AI agent workbench to suggest which Apify scrapers to use based on your ICP and OFFER. Configure you ICP and OFFER in the config folder.
+
+## HOW TO USE
+
+Simply paste in the `lead_gen_prompt.md` found in the prompts folder. Provide you OFFER and ICP in the prompt directly or via the config.
+
+## DISCLAIMER
+
+Pay close attention to what you are doing to avoid wasting time and credits.
