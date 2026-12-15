@@ -19,7 +19,7 @@ Ask your AI agent workbench to suggest which Apify scrapers to use based on your
 
 ## HOW TO USE
 
-Simply paste in the `lead_gen_prompt.md` found in the prompts folder. Provide you OFFER and ICP in the prompt directly or via the config.
+Simply paste in the `lead_gen_prompt.md` found in the prompts folder. Provide your OFFER and ICP in the prompt directly or via the config.
 
 ## DISCLAIMER
 
