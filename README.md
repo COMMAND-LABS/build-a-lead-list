@@ -15,7 +15,7 @@ Resources for the hands-on "Build a Lead List with Apify" lab
 
 ## OVERVIEW OF PIPELINE
 
-Ask your AI agent workbench to suggest which Apify scrapers to use based on your ICP and OFFER. Configure you ICP and OFFER in the config folder.
+Ask your AI agent workbench to suggest which Apify scrapers to use based on your ICP and OFFER. Configure your ICP and OFFER in the config folder.
 
 ## HOW TO USE
 
