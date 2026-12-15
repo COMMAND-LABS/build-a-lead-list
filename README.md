@@ -13,13 +13,13 @@ Resources for the hands-on "Build a Lead List with Apify" lab
     - Apply any promo codes on the `Console > Billing > Subscription` page
 - A clearly defined OFFER and ICP
 
-## OVERVIEW OF PIPELINE
-
-Ask your AI agent workbench to suggest which Apify scrapers to use based on your ICP and OFFER. Configure your ICP and OFFER in the config folder.
-
 ## HOW TO USE
 
 Simply paste in the `lead_gen_prompt.md` found in the prompts folder. Provide your OFFER and ICP in the prompt directly or via the config.
+
+## OVERVIEW OF PIPELINE
+
+Ask your AI agent workbench to suggest which Apify scrapers to use based on your ICP and OFFER. The prompt will have your AI agent walk you through the needed Apify scrapers that will generate your leads.
 
 ## DISCLAIMER
 
